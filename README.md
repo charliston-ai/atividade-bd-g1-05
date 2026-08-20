@@ -13,6 +13,7 @@ Repositório da atividade teórica da disciplina **Banco de Dados 2026**.
 |---|---|
 | [`ATIVIDADE-teorica-ia-dba-grupo-G1-05-amorim.md`](ATIVIDADE-teorica-ia-dba-grupo-G1-05-amorim.md) | Entrega principal da atividade |
 | [`sql/validacao-postgresql-g1-05.sql`](sql/validacao-postgresql-g1-05.sql) | Script de validação executado em PostgreSQL 16.14 |
+| [`AUDITORIA.md`](AUDITORIA.md) | Registro da verificação de fontes e da correção de erros encontrados |
 
 ## Tema
 
