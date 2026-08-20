@@ -1,0 +1,10 @@
+# Material bibliográfico protegido por direito autoral — não versionar
+*.pdf
+parte_*.pdf
+
+# Artefatos locais
+pgdata/
+*.log
+.DS_Store
+.venv/
+__pycache__/
