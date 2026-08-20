@@ -4,7 +4,7 @@
 **Grupo:** G1-05
 **Turma:** Banco de Dados 2026
 **Data:** 19/08/2026
-**Repositório Git:** https://github.com/SEU-USUARIO/atividade-bd-g1-05 `[INSERIR URL REAL DO REPOSITÓRIO]`
+**Repositório Git:** https://github.com/charliston-ai/atividade-bd-g1-05
 
 ---
 
@@ -1237,4 +1237,4 @@ capacidade de produção, mas a responsabilidade pela correção permanece integ
 
 
 
-https://github.com/SEU-USUARIO/atividade-bd-g1-05 `[INSERIR URL REAL DO REPOSITÓRIO]`
+https://github.com/charliston-ai/atividade-bd-g1-05
